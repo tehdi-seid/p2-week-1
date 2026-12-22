@@ -1,6 +1,6 @@
 ## Sample Data (Task 4)
 
-The `database/seed.sql` file populates the Knowledge Base database with realistic sample data.
+The `seed.sql` file populates the Knowledge Base database with realistic sample data.
 
 The seed file includes:
 
